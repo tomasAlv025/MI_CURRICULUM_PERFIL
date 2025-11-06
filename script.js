@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     boton.addEventListener("click", () => {
         // Ruta al archivo del CV
         const enlace = document.createElement("a");
-        enlace.href = "../../tomas/cv_tomas_2025.pdf"; // 🔧 ← Cambia esta ruta si tu archivo está en otro lugar
+        enlace.href = "cv tomas - 2025 2.pdf"; // 🔧 ← Cambia esta ruta si tu archivo está en otro lugar
         enlace.download = "CV_Tomas_Alvarez_Brito.pdf";
         enlace.click();
 
@@ -24,4 +24,5 @@ document.addEventListener("DOMContentLoaded", () => {
         }, 3000);
     });
 });
+
 
